@@ -5,10 +5,10 @@ class Solution:
         tr, tc = target
 
         directions = [
-            (-1, 0, 1),  # Up
-            (0, 1, 2),   # Right
-            (1, 0, 4),   # Down
-            (0, -1, 8)   # Left
+            (-1, 0, 1),
+            (0, 1, 2),  
+            (1, 0, 4),   
+            (0, -1, 8)   
         ]
 
         q = deque()
